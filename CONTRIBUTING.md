@@ -26,7 +26,8 @@ A pull request merges when both required checks are green:
 
 - **`CI passed`**: one aggregate job that succeeds only when every needed job succeeded.
   A skipped job counts as a failure unless the workflow lists it as allowed to be skipped.
-- **`code-review`**: green when a comment on the pull request names the current head commit:
+- **`code-review`**: green when a comment by a repository owner, member or collaborator names the
+  current head commit (the shared action ignores other commenters):
 
   ```
   <!-- code-review: done --> head <full 40-character SHA>: findings fixed
