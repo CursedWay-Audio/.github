@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches: [$default-branch]
+  pull_request:
+    branches: [$default-branch]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  # Replace this job with the repository's real build and test jobs.
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: echo "build and test here"
+
+  # The single required status check. List every job above in `needs`.
+  ok:
+    name: CI passed
+    if: always()
+    needs: [test]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: ansromanov/ci-workflows/check-needs@b73c2da14f45d9f8aa6fb18c5ef54699f60da262 # v1.0.1
+        with:
+          needs: ${{ toJSON(needs) }}
+          # allow-skipped: jobs that may be skipped on a push or pull request

@@ -1,0 +1,5 @@
+{
+  "name": "Code review gate",
+  "description": "The `code-review` required check: green when a review marker comment names the current head commit.",
+  "categories": ["Continuous integration"]
+}
