@@ -36,8 +36,8 @@ A pull request merges when both required checks are green:
   A new push moves the head and resets the check.
 
 Both come from the shared pieces in
-[ansromanov/ci-workflows](https://github.com/ansromanov/ci-workflows), pinned to a commit SHA
-(plugin repositories call them through `cwa-shared`). Pin every GitHub Action to a full commit SHA.
+[ansromanov/ci-workflows](https://github.com/ansromanov/ci-workflows), pinned to a commit SHA.
+Pin every GitHub Action to a full commit SHA.
 
 ## Security
 

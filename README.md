@@ -12,7 +12,7 @@ Organisation-wide defaults for [CursedWay-Audio](https://github.com/CursedWay-Au
 
 The shared pieces are not copied here. Repositories use
 [ansromanov/ci-workflows](https://github.com/ansromanov/ci-workflows) directly, pinned to a commit
-SHA (currently `b73c2da14f45d9f8aa6fb18c5ef54699f60da262`, v1.0.1):
+SHA (currently `c443f5f27c1dc8402cd21e3769c48e743c7d8519`, v1.1.0):
 
 - `check-needs`: the aggregate `CI passed` job.
 - `code-review`: the `code-review` gate.
