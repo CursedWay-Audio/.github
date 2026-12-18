@@ -7,7 +7,6 @@ Organisation-wide defaults for [CursedWay-Audio](https://github.com/CursedWay-Au
 | `profile/README.md` | The organisation profile page |
 | `CONTRIBUTING.md`, `SECURITY.md` | Default community files for repositories without their own |
 | `.github/PULL_REQUEST_TEMPLATE.md`, `.github/ISSUE_TEMPLATE/` | Default pull request and issue templates |
-| `workflow-templates/` | Starter workflows offered in every repository of the organisation (`CI passed`, `code-review`) |
 
 ## Shared CI
 

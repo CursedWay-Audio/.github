@@ -1,5 +1,0 @@
-{
-  "name": "CI with the `CI passed` gate",
-  "description": "Build jobs plus the single aggregate `CI passed` check that branch rules require.",
-  "categories": ["Continuous integration"]
-}
