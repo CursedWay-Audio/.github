@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: validate YAML and workflow pins
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Every YAML file parses
+        run: |
+          python3 - <<'PY'
+          import pathlib, sys, yaml
+          bad = 0
+          for path in sorted(pathlib.Path(".").rglob("*.y*ml")):
+              if ".git" in path.parts:
+                  continue
+              try:
+                  list(yaml.safe_load_all(path.read_text()))
+              except yaml.YAMLError as error:
+                  print(f"::error file={path}::{error}")
+                  bad = 1
+          sys.exit(bad)
+          PY
+      - name: Workflow actions are pinned to a commit SHA
+        run: |
+          if grep -rnE 'uses: +[^ ]+@' .github/workflows | grep -vE '@[0-9a-f]{40}( |$)'; then
+            echo "::error::pin every action to a full commit SHA"
+            exit 1
+          fi
+
+  ok:
+    name: CI passed
+    if: always()
+    needs: [validate]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: ansromanov/ci-workflows/check-needs@b73c2da14f45d9f8aa6fb18c5ef54699f60da262 # v1.0.1
+        with:
+          needs: ${{ toJSON(needs) }}
