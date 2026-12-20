@@ -47,6 +47,6 @@ jobs:
     needs: [validate]
     runs-on: ubuntu-latest
     steps:
-      - uses: ansromanov/ci-workflows/check-needs@b73c2da14f45d9f8aa6fb18c5ef54699f60da262 # v1.0.1
+      - uses: ansromanov/ci-workflows/check-needs@c443f5f27c1dc8402cd21e3769c48e743c7d8519 # v1.1.0
         with:
           needs: ${{ toJSON(needs) }}
