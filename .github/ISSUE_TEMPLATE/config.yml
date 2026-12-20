@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a vulnerability
+    url: https://github.com/CursedWay-Audio/.github/blob/main/SECURITY.md
+    about: Do not use a public issue for security problems.
