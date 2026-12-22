@@ -26,19 +26,6 @@ A pull request merges when both required checks are green:
 
 - **`CI passed`**: one aggregate job that succeeds only when every needed job succeeded.
   A skipped job counts as a failure unless the workflow lists it as allowed to be skipped.
-- **`code-review`**: green when a comment by a repository owner, member or collaborator names the
-  current head commit (the shared action ignores other commenters):
-
-  ```
-  <!-- code-review: done --> head <full 40-character SHA>: findings fixed
-  ```
-
-  A new push moves the head and resets the check.
-
-Both come from the shared pieces in
-[ansromanov/ci-workflows](https://github.com/ansromanov/ci-workflows), pinned to a commit SHA.
-Pin every GitHub Action to a full commit SHA.
-
 ## Security
 
 Never commit secrets, tokens or personal data. To report a vulnerability, follow
