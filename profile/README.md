@@ -14,11 +14,8 @@ and open source libraries and utilities for guitarists, producers and DAW users.
 
 ## Downloads
 
-Plugin, app and launcher installers are published, binaries only, in
-[cwa-releases](https://github.com/CursedWay-Audio/cwa-releases). The CursedWay Audio Launcher
-installs and updates everything from there and needs no GitHub account.
-
-The plugins and the launcher are developed in private repositories.
+The plugins, the app and the launcher are not offered as public downloads at the moment. They are
+developed in private repositories.
 
 ## Contributing and security
 
