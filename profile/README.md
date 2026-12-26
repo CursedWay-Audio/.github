@@ -10,11 +10,10 @@ and open source libraries and utilities for guitarists, producers and DAW users.
 | [guitar-tabs-rs](https://github.com/CursedWay-Audio/guitar-tabs-rs) | Rust library: convert Guitar Pro, MIDI and MusicXML, prepare songs for a DAW, transpose and change tunings, generate drums, bass and harmony. Published on crates.io as `guitar-tabs`. |
 | [reaper-mcp-rs](https://github.com/CursedWay-Audio/reaper-mcp-rs) | Rust MCP server for REAPER: lets an AI agent control projects, tracks, FX, MIDI and rendering, and check the result with loudness and spectrum analysis. |
 | [wireaudio](https://github.com/CursedWay-Audio/wireaudio) | Low-latency ALSA studio engine for Linux with a shared multi-client audio bus and a desktop control center. |
-| [riffgod-soundfonts](https://github.com/CursedWay-Audio/riffgod-soundfonts) | SoundFonts that riffgod offers to download on first run; authors and licences are listed in the repository. |
 
 ## Downloads
 
-The plugins, the app and the launcher are not offered as public downloads at the moment. They are
+The plugins and the launcher are not offered as public downloads at the moment. They are
 developed in private repositories.
 
 ## Contributing and security
